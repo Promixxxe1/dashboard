@@ -1,0 +1,169 @@
+INDEX.CSS
+
+/* General page setup */
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f5f6fa;
+  color: #222;
+  margin: 0;
+  padding: 0;
+}
+
+/* App container styling */
+.app-container {
+  max-width: 900px;
+  margin: 30px auto;
+  padding: 20px;
+}
+
+/* Header styling */
+.app-header {
+  text-align: center;
+  background-color: #007bff;
+  color: white;
+  border-radius: 10px;
+  padding: 20px;
+  margin-bottom: 20px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+.app-header h1 {
+  margin: 0;
+  font-size: 2rem;
+}
+
+.counts {
+  margin-top: 10px;
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+}
+
+/* Empty text when no tasks */
+.empty {
+  text-align: center;
+  color: gray;
+  font-style: italic;
+  margin-top: 50px;
+}
+
+/* Form section styling */
+.card-form {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 30px;
+}
+
+.input-title {
+  padding: 10px;
+  font-size: 1rem;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  width: 200px;
+  outline: none;
+}
+
+.input-title:focus {
+  border-color: #007bff;
+}
+
+.input-color {
+  border: none;
+  background: none;
+  width: 40px;
+  height: 40px;
+  cursor: pointer;
+}
+
+.btn-add {
+  padding: 10px 20px;
+  background-color: #28a745;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.2s;
+}
+
+.btn-add:hover {
+  background-color: #218838;
+}
+
+/* Grid layout for cards */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+/* Card styling */
+.card {
+  background-color: #e2e8f0;
+  border-radius: 10px;
+  padding: 15px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  cursor: pointer;
+  transition: 0.2s;
+  user-select: none;
+}
+
+.card:hover {
+  transform: scale(1.02);
+}
+
+.card.completed {
+  opacity: 0.7;
+  text-decoration: line-through;
+}
+
+/* Header part of each card */
+.card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.card-title {
+  font-size: 1.2rem;
+  font-weight: bold;
+  margin: 0;
+}
+
+/* Delete button */
+.card-delete {
+  background-color: transparent;
+  color: #dc3545;
+  font-size: 1.5rem;
+  border: none;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.2s;
+}
+
+.card-delete:hover {
+  color: red;
+}
+
+/* Badge for Completed / To do */
+.card-badge {
+  margin-top: 10px;
+  text-align: center;
+}
+
+.badge {
+  padding: 5px 10px;
+  border-radius: 10px;
+  color: white;
+  font-weight: bold;
+}
+
+.badge.todo {
+  background-color: #ffc107;
+}
+
+.badge.done {
+  background-color: #28a745;
+}
